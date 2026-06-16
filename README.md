@@ -30,8 +30,6 @@
 
 Security enthusiast focused on discovering vulnerabilities, improving software reliability, and contributing to open-source security.
 
-Currently contributing through:
-
 * 🏢 BugQore
 * 👥 CODEOPS47 Security Team
 * 🌍 Open Source Security Community
