@@ -12,8 +12,6 @@
 <img src="https://img.shields.io/badge/🏢%20BugQore-Visit%20Website-dc2626?style=for-the-badge" />
 </a>
 
-<img src="https://img.shields.io/badge/👥%20CODEOPS47-Security%20Team-991b1b?style=for-the-badge" />
-
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=DC2626&center=true&vCenter=true&width=900&lines=Security+Researcher;Vulnerability+Hunter;Open+Source+Contributor;Memory+Safety+Research;Code+Auditor;Building+Secure+Systems" />
@@ -31,7 +29,6 @@
 Security enthusiast focused on discovering vulnerabilities, improving software reliability, and contributing to open-source security.
 
 * 🏢 BugQore
-* 👥 CODEOPS47 Security Team
 * 🌍 Open Source Security Community
 
 ---
